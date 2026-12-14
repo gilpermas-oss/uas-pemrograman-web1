@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruang Pelatihan | Belajar dan Berkembang</title>
+  <link rel="stylesheet" href="gaya.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="kepala">
+    <a class="logo" href="#beranda">Ruang<span>Pelatihan</span></a>
+    <button class="menu-hp" id="tombolMenu" aria-label="Buka menu">☰</button>
+    <nav id="navigasi">
+      <a href="#beranda">Beranda</a>
+      <a href="#pelatihan">Pelatihan</a>
+      <a href="#materi">Materi</a>
+      <a href="#jadwal">Jadwal</a>
+      <a href="#pendaftaran">Pendaftaran</a>
+      <a href="#peserta">Data Peserta</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-teks">
+        <p class="label-atas">TINGKATKAN KEMAMPUANMU</p>
+        <h1>Belajar Hal Baru,<br><span>Raih Peluang Baru.</span></h1>
+        <p>Temukan berbagai pelatihan menarik untuk mengembangkan kemampuan, menambah pengalaman, dan mempersiapkan masa depan.</p>
+        <a class="tombol utama" href="#pelatihan">Lihat Pelatihan</a>
+        <a class="tombol garis" href="#pendaftaran">Daftar Sekarang</a>
+      </div>
+      <div class="hero-kartu">
+        <div class="lingkaran">✦</div>
+        <p class="kartu-kecil">RUANG UNTUK BERTUMBUH</p>
+        <h2>Tambah ilmu.<br>Asah kemampuan.<br>Wujudkan impian.</h2>
+        <div class="garis-hias"></div>
+        <p>Belajar langsung • Materi terarah • Pengalaman berharga</p>
+      </div>
+    </section>
+
+    <section class="bagian" id="pelatihan">
+      <div class="judul-bagian">
+        <p class="label-atas">PILIH PROGRAMMU</p>
+        <h2>Daftar Pelatihan</h2>
+        <p>Temukan program yang sesuai dengan minat dan kebutuhanmu.</p>
+      </div>
+      <div class="kartu-pelatihan" id="daftarPelatihan">
+        <p class="status" id="statusPelatihan">Memuat data pelatihan...</p>
+      </div>
+    </section>
+
+    <section class="bagian bagian-lembut" id="materi">
+      <div class="judul-bagian">
+        <p class="label-atas">APA YANG AKAN DIPELAJARI?</p>
+        <h2>Materi Pelatihan</h2>
+        <p>Materi disusun agar mudah dipahami dan dapat langsung dipraktikkan.</p>
+      </div>
+      <div class="materi-grid">
+        <article class="materi-kartu"><span>01</span><h3>Dasar-Dasar Materi</h3><p>Mengenal konsep dan pengetahuan dasar sesuai bidang pelatihan.</p></article>
+        <article class="materi-kartu"><span>02</span><h3>Praktik Langsung</h3><p>Mengerjakan latihan sederhana untuk memahami materi.</p></article>
+        <article class="materi-kartu"><span>03</span><h3>Proyek Mini</h3><p>Membuat hasil karya sederhana berdasarkan materi yang dipelajari.</p></article>
+      </div>
+    </section>
+
+    <section class="bagian" id="jadwal">
+      <div class="judul-bagian">
+        <p class="label-atas">ATUR WAKTUMU</p>
+        <h2>Jadwal Kegiatan</h2>
+        <p>Perhatikan jadwal sebelum mengisi formulir pendaftaran.</p>
+      </div>
+      <div class="tabel-bungkus">
+        <table>
+          <thead><tr><th>Nama Pelatihan</th><th>Hari</th><th>Waktu</th><th>Tempat</th></tr></thead>
+          <tbody>
+            <tr><td>Desain Grafis Dasar</td><td>Sabtu</td><td>09.00–12.00</td><td>Ruang Kreatif</td></tr>
+            <tr><td>Pengembangan Web Dasar</td><td>Minggu</td><td>09.00–12.00</td><td>Laboratorium Komputer</td></tr>
+            <tr><td>Digital Marketing</td><td>Sabtu</td><td>13.00–16.00</td><td>Ruang Diskusi</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bagian bagian-lembut" id="pendaftaran">
+      <div class="judul-bagian">
+        <p class="label-atas">GABUNG BERSAMA KAMI</p>
+        <h2>Formulir Pendaftaran</h2>
+        <p>Isi data dengan benar. Kolom bertanda * wajib diisi.</p>
+      </div>
+      <form id="formPendaftaran" class="formulir">
+        <div class="kolom-form">
+          <label for="nama">Nama lengkap *</label>
+          <input id="nama" name="nama" type="text" placeholder="Masukkan nama lengkap" required>
+        </div>
+        <div class="kolom-form">
+          <label for="email">Alamat email *</label>
+          <input id="email" name="email" type="email" placeholder="nama@email.com" required>
+        </div>
+        <div class="kolom-form">
+          <label for="telepon">Nomor telepon *</label>
+          <input id="telepon" name="telepon" type="tel" placeholder="08xxxxxxxxxx" required>
+        </div>
+        <div class="kolom-form">
+          <label for="pilihan">Pilih pelatihan *</label>
+          <select id="pilihan" name="pilihan" required>
+            <option value="">-- Pilih pelatihan --</option>
+            <option>Desain Grafis Dasar</option>
+            <option>Pengembangan Web Dasar</option>
+            <option>Digital Marketing</option>
+          </select>
+        </div>
+        <div class="kolom-form penuh">
+          <label for="catatan">Catatan tambahan</label>
+          <textarea id="catatan" name="catatan" rows="3" placeholder="Tuliskan pertanyaan atau catatan jika ada"></textarea>
+        </div>
+        <button class="tombol utama penuh tombol-kirim" type="submit">Kirim Pendaftaran</button>
+        <p id="pesanForm" class="pesan penuh" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="bagian" id="peserta">
+      <div class="judul-bagian">
+        <p class="label-atas">PENGELOLAAN PENDAFTARAN</p>
+        <h2>Data Peserta</h2>
+        <p>Data pendaftaran tersimpan pada penyimpanan peramban ini.</p>
+      </div>
+      <div class="tabel-bungkus">
+        <table>
+          <thead><tr><th>Nama</th><th>Email</th><th>Nomor Telepon</th><th>Pelatihan</th><th>Tindakan</th></tr></thead>
+          <tbody id="isiPeserta"><tr><td colspan="5">Belum ada peserta yang mendaftar.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo logo-bawah" href="#beranda">Ruang<span>Pelatihan</span></a>
+    <p>Tempat belajar, bertumbuh, dan mengembangkan kemampuan.</p>
+    <small>© 2026 Ruang Pelatihan — Proyek UAS Pemrograman Web 1</small>
+  </footer>
+  <script src="program.js"></script>
+</body>
+</html>

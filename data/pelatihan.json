@@ -1,0 +1,29 @@
+[
+  {
+    "nama": "Desain Grafis Dasar",
+    "deskripsi": "Pelajari prinsip desain, komposisi, warna, dan pembuatan karya visual sederhana.",
+    "jadwal": "Sabtu, 09.00–12.00",
+    "tempat": "Ruang Kreatif",
+    "biaya": "Rp75.000",
+    "ikon": "🎨",
+    "gambar": "gambar/desain-grafis.svg"
+  },
+  {
+    "nama": "Pengembangan Web Dasar",
+    "deskripsi": "Kenali dasar pembuatan halaman web menggunakan HTML, CSS, dan JavaScript.",
+    "jadwal": "Minggu, 09.00–12.00",
+    "tempat": "Laboratorium Komputer",
+    "biaya": "Rp100.000",
+    "ikon": "💻",
+    "gambar": "gambar/komputer.svg"
+  },
+  {
+    "nama": "Digital Marketing",
+    "deskripsi": "Pelajari strategi pemasaran digital, media sosial, dan pembuatan konten.",
+    "jadwal": "Sabtu, 13.00–16.00",
+    "tempat": "Ruang Diskusi",
+    "biaya": "Rp85.000",
+    "ikon": "📈",
+    "gambar": "gambar/digital-marketing.svg"
+  }
+]
