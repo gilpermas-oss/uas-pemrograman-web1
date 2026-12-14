@@ -1,4 +1,4 @@
-# PROJECT UAS PEMROGRAMAN WEB 1
+<img width="1470" height="956" alt="Tangkapan Layar 2026-12-15 pukul 01 20 33" src="https://github.com/user-attachments/assets/3247a2b7-6c6a-48bd-94b0-256dc6b2680e" /># PROJECT UAS PEMROGRAMAN WEB 1
 ## RUANG PELATIHAN DIGITAL
 
 ### 1. Identitas Mahasiswa
@@ -59,7 +59,23 @@ uas-pemrograman-web1/
 ```
 
 ### 6. Screenshot Website
-Screenshot halaman website akan ditampilkan pada bagian ini.
+1. Tampilan Halaman Utama (Beranda)
+<img width="1470" height="956" alt="Tangkapan Layar 2026-12-15 pukul 01 20 33" src="https://github.com/user-attachments/assets/3cc37286-aed0-45db-8cfa-20e6e45ae768" />
+
+2. Tampilan Daftar Program Pelatihan
+<img width="1470" height="956" alt="Tangkapan Layar 2026-12-15 pukul 01 20 38" src="https://github.com/user-attachments/assets/8e7b808a-aac5-4fd2-8086-9e84997ffb6c" />
+
+3. Tampilan Materi Pelatihan
+<img width="1470" height="956" alt="Tangkapan Layar 2026-12-15 pukul 01 20 41" src="https://github.com/user-attachments/assets/1d133f41-826e-4f65-96c5-acb0a85d9abe" />
+
+4. Tampilan Jadwal Pelatihan
+<img width="1470" height="956" alt="Tangkapan Layar 2026-12-15 pukul 01 20 44" src="https://github.com/user-attachments/assets/cadc2f0b-3dca-4d50-9499-f0576e1a385c" />
+
+5. Tampilan Formulir Pendaftaran Peserta
+<img width="1470" height="956" alt="Tangkapan Layar 2026-12-15 pukul 01 20 48" src="https://github.com/user-attachments/assets/1f2ecb0a-d562-49ae-89b8-19e11e372765" />
+
+6. Tampilan Data Peserta yang Telah Mendaftar
+<img width="1470" height="956" alt="Tangkapan Layar 2026-12-15 pukul 01 20 54" src="https://github.com/user-attachments/assets/5d6d3463-b29b-4b1f-8fa9-307c3210a449" />
 
 ### 7. Link Website
 https://gilpermas-oss.github.io/uas-pemrograman-web1/
