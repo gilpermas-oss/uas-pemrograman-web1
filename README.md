@@ -1,74 +1,75 @@
-# RUANG PELATIHAN
+# PROJECT UAS PEMROGRAMAN WEB 1
+## RUANG PELATIHAN DIGITAL
 
-## Identitas Mahasiswa
-- Nama: Agil Mirajul Aulia
-- NIM: 241091700654
-- Nomor absensi: 2
-- Mata kuliah: Pemrograman Web 1
-- Tema UAS: Website Pendaftaran Workshop dan Pelatihan
+### 1. Identitas Mahasiswa
+- **Nama: Agil Mirajul Aulia
+- **NIM: 241091700654
+- **Nomor Absensi: 2
+- **Mata Kuliah: Pemrograman Web 1
+- **Tema: Website Ruang Pelatihan Digital
 
-## Deskripsi Website
-Ruang Pelatihan merupakan website simulasi pendaftaran workshop dan pelatihan. Website ini menyajikan informasi program, materi, jadwal, biaya, serta formulir pendaftaran peserta.
+### 2. Deskripsi Website
+Ruang Pelatihan Digital merupakan website informasi dan pendaftaran pelatihan yang bertujuan membantu pengguna menemukan berbagai program pelatihan untuk meningkatkan keterampilan dan kemampuan di bidang digital.
 
-## Tujuan
-Membantu calon peserta melihat informasi pelatihan dan melakukan simulasi pendaftaran secara mudah melalui komputer maupun telepon genggam.
+Website ini dirancang dengan tampilan modern, sederhana, responsif, dan mudah digunakan melalui komputer maupun smartphone.
 
-## Fitur Utama
-1. Halaman utama dan navigasi.
-2. Daftar program pelatihan yang dimuat dari berkas JSON.
-3. Informasi materi, jadwal, tempat, dan biaya.
-4. Formulir pendaftaran peserta.
-5. Validasi kolom wajib, format email, dan nomor telepon.
-6. Notifikasi keberhasilan atau kesalahan.
-7. Tabel data peserta.
-8. Fitur menambah dan menghapus data peserta.
-9. Penyimpanan data simulasi menggunakan localStorage.
-10. Tampilan responsif untuk komputer dan telepon genggam.
+### 3. Fitur Website
+- Halaman utama website.
+- Navigasi menu website.
+- Informasi program pelatihan.
+- Formulir pendaftaran peserta.
+- Validasi input formulir.
+- Notifikasi keberhasilan dan kesalahan.
+- Pengelolaan data dengan JavaScript.
+- Manipulasi elemen menggunakan DOM.
+- Event Handling.
+- Manipulasi tampilan dan efek menggunakan jQuery.
+- Pengambilan data JSON menggunakan AJAX.
+- Tampilan responsif.
 
-## Teknologi yang Digunakan
-- HTML: menyusun struktur halaman dengan elemen semantik.
-- CSS: mengatur desain dan tampilan responsif.
-- JavaScript: variabel, tipe data, operator, percabangan, fungsi, array, perulangan, dan validasi.
-- DOM dan Event Handling: membaca input, membuat elemen, memperbarui tampilan, serta menangani interaksi.
-- jQuery: selector, `.text()`, `.html()`, `.val()`, `.append()`, `.remove()`, `.fadeIn()`, `.slideDown()`, `.slideToggle()`, dan `.on()`.
-- AJAX: mengambil data program dari `data/pelatihan.json` tanpa memuat ulang seluruh halaman.
-- JSON: menyimpan data program pelatihan.
-- localStorage: menyimpan data pendaftaran pada peramban yang sama.
+### 4. Teknologi yang Digunakan
+- HTML5
+- CSS3
+- JavaScript
+- DOM
+- Event Handling
+- jQuery
+- AJAX
+- JSON
+- GitHub
+- GitHub Pages
 
-## Struktur Folder
+### 5. Struktur Folder
 ```text
-Proyek-UAS-Ruang-Pelatihan/
-├── index.html
-├── gaya.css
-├── program.js
-├── README.md
+uas-pemrograman-web1/
+│
 ├── data/
 │   └── pelatihan.json
-└── gambar/
-    ├── desain-grafis.svg
-    ├── komputer.svg
-    ├── digital-marketing.svg
-    └── workshop.svg
+│
+├── gambar/
+│   ├── workshop.svg
+│   ├── komputer.svg
+│   ├── digital-marketing.svg
+│   └── desain-grafis.svg
+│
+├── gaya.css
+├── index.html
+├── program.js
+└── README.md
 ```
 
-## Cara Menjalankan Website
-1. Ekstrak folder proyek.
-2. Buka folder proyek menggunakan Visual Studio Code.
-3. Pastikan koneksi internet tersedia untuk memuat pustaka jQuery dari CDN.
-4. Jalankan `index.html` menggunakan ekstensi Live Server.
-5. Buka alamat lokal yang ditampilkan Live Server pada peramban.
-6. Uji menu, daftar pelatihan, formulir, validasi, dan pengelolaan data peserta.
+### 6. Screenshot Website
+Screenshot halaman website akan ditampilkan pada bagian ini.
 
-Catatan: AJAX membaca berkas JSON lokal. Karena itu, jalankan melalui Live Server atau server web lokal, bukan dengan membuka berkas HTML secara langsung.
+### 7. Link Website
+https://gilpermas-oss.github.io/uas-pemrograman-web1/
 
-## Repository GitHub
-Tambahkan tautan repository setelah proyek diunggah ke GitHub.
+### 8. Video Tutorial
+Link video tutorial: **(Tambahkan link video Google Drive atau YouTube setelah video selesai dibuat).**
 
-## Tautan Website
-Tambahkan tautan publikasi GitHub Pages setelah website diterbitkan.
+### 9. Repository GitHub
+https://github.com/gilpermas-oss/uas-pemrograman-web1
 
-## Screenshot Website
-Masukkan tangkapan layar halaman beranda, daftar pelatihan, formulir pendaftaran, dan tabel data peserta setelah pengujian.
-
-## Video Tutorial
-Tambahkan tautan video tutorial setelah video direkam dan diunggah ke Google Drive atau YouTube dengan akses yang dapat dibuka dosen.
+---
+**Project Ujian Akhir Semester (UAS) Pemrograman Web 1**  
+Universitas Pamulang
