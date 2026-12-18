@@ -81,7 +81,7 @@ uas-pemrograman-web1/
 https://gilpermas-oss.github.io/uas-pemrograman-web1/
 
 ### 8. Video Tutorial
-Link video tutorial: **(Tambahkan link video Google Drive atau YouTube setelah video selesai dibuat).**
+https://youtu.be/zYVyQvzdo00?is=4arsW2mzr--c81Et
 
 ### 9. Repository GitHub
 https://github.com/gilpermas-oss/uas-pemrograman-web1
